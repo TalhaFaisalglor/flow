@@ -12,3 +12,5 @@ Session.vim
 # Supabase
 **/supabase/.branches
 **/supabase/.temp
+config.bat
+node_modules
